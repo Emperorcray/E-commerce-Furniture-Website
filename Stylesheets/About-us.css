@@ -92,13 +92,13 @@ body{
         font-size: 15px;
     }
     section{
-        height: 440vh;
+        height: 3900px;
         width: 100%;
     }
     .main_div{
-        height: 80vh;
+        height: 600px;
         width: 100%;
-        background-image: url("Images/Living-room-design-for-about-us-page.jpg");
+        background-image: url("../Images/Living-room-design-for-about-us-page.jpg");
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
@@ -119,17 +119,15 @@ body{
         font-weight: 600;
     }
     .Our_story{
-        height: 80vh;
+        height: 800px;
         width: 100%;
-        border: 1px solid;
         display: flex;
         justify-content: space-evenly;
         align-items: center;
     }
     .story_info{
-        height: 60vh;
+        height: auto;
         width: 50vw;
-        border: 1px solid;
         align-content: center;
     }
     .story_heading{
@@ -137,14 +135,13 @@ body{
         font-size: 30px;
     }
     .story{
-        height: 40vh;
         width: 43vw;
         margin-top: 15px;
         font-size: 17px;
         color: #4b5563;
     }
     .story_img{
-        height: 40vh;
+        height: 500px;
         width: 40vw;
         background-color: #e7e7e7;
         text-align: center;
@@ -152,19 +149,19 @@ body{
         border-radius: 6px 6px 6px 6px;
     }
     .story_img>img{
-        height: 30vh;
+        height: 400px;
         width: 35vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .our_values{
-        height: 100vh;
+        height: 1000px;
         width: 100%;
         background-color: rgb(249 250 251);
         align-content: center;
     }
     .our_values_heading{
-        height: 25vh;
+        height: 180px;
         width: 100%;
         display: grid;
         place-content: center;
@@ -183,14 +180,14 @@ body{
         text-align: center;
     }
     .values_container{
-        height: 60vh;
+        height: 600px;
         width: 100%;
         display: flex;
         align-items: center;
         justify-content: space-evenly;
     }
     .values_container>div{
-        height: 40vh;
+        height: 400px;
         width: 20vw;
         display: grid;
         place-content: center;
@@ -212,17 +209,17 @@ body{
     .values_info{
         width: 16vw;
         margin-top: 20px;
-        font-size: 16px;
+        font-size: 17px;
         text-align: center;
         color: #4b5563;
     }
     .meet_our_team{
-        height: 130vh;
+        height: 1200px;
         width: 100%;
         align-content: center;
     }
     .meet_team_heading{
-        height: 20vh;
+        height: 130px;
         width: 100%;
         display: grid;
         place-content: center;
@@ -240,20 +237,20 @@ body{
         font-weight: 500;
     }
     .myteam_div{
-        height: 94vh;
+        height: 900px;
         width: 100%;
         display: flex;
         justify-content: space-evenly;
         align-items: center;
     }
     .myteam_div>div{
-        height: 80vh;
+        height: 700px;
         width: 30vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .team_member_img{
-        height: 50vh;
+        height: 400px;
         width: 100%;
     }
     .team_member_img>img{
@@ -283,7 +280,7 @@ body{
         margin-left: 30px;
     }
     .final{
-        height: 50vh;
+        height: 300px;
         width: 100%;
         background-color: #e68429;
         display: flex;
@@ -542,13 +539,13 @@ body{
         border-radius: 6px 6px 6px 6px;
     }
     section{
-        height: 440vh;
+        height: 3900px;
         width: 100%;
     }
     .main_div{
-        height: 80vh;
+        height: 600px;
         width: 100%;
-        background-image: url("Images/Living-room-design-for-about-us-page.jpg");
+        background-image: url("../Images/Living-room-design-for-about-us-page.jpg");
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
@@ -569,15 +566,16 @@ body{
         font-weight: 600;
     }
     .Our_story{
-        height: 80vh;
+        height: 800px;
         width: 100%;
         display: flex;
         justify-content: space-evenly;
         align-items: center;
     }
     .story_info{
-        height: 70vh;
+        height: auto;
         width: 50vw;
+        align-content: center;
     }
     .story_heading{
         font-weight: 700;
@@ -590,7 +588,7 @@ body{
         color: #4b5563;
     }
     .story_img{
-        height: 60vh;
+        height: 500px;
         width: 40vw;
         background-color: #e7e7e7;
         text-align: center;
@@ -598,19 +596,19 @@ body{
         border-radius: 6px 6px 6px 6px;
     }
     .story_img>img{
-        height: 50vh;
+        height: 400px;
         width: 35vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .our_values{
-        height: 100vh;
+        height: 1000px;
         width: 100%;
         background-color: rgb(249 250 251);
         align-content: center;
     }
     .our_values_heading{
-        height: 25vh;
+        height: 180px;
         width: 100%;
         display: grid;
         place-content: center;
@@ -629,14 +627,14 @@ body{
         text-align: center;
     }
     .values_container{
-        height: 60vh;
+        height: 600px;
         width: 100%;
         display: flex;
         align-items: center;
         justify-content: space-evenly;
     }
     .values_container>div{
-        height: 40vh;
+        height: 400px;
         width: 20vw;
         display: grid;
         place-content: center;
@@ -658,17 +656,17 @@ body{
     .values_info{
         width: 16vw;
         margin-top: 20px;
-        font-size: 16px;
+        font-size: 17px;
         text-align: center;
         color: #4b5563;
     }
     .meet_our_team{
-        height: 130vh;
+        height: 1200px;
         width: 100%;
         align-content: center;
     }
     .meet_team_heading{
-        height: 20vh;
+        height: 130px;
         width: 100%;
         display: grid;
         place-content: center;
@@ -686,20 +684,20 @@ body{
         font-weight: 500;
     }
     .myteam_div{
-        height: 94vh;
+        height: 900px;
         width: 100%;
         display: flex;
         justify-content: space-evenly;
         align-items: center;
     }
     .myteam_div>div{
-        height: 80vh;
+        height: 700px;
         width: 30vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .team_member_img{
-        height: 50vh;
+        height: 400px;
         width: 100%;
     }
     .team_member_img>img{
@@ -729,7 +727,7 @@ body{
         margin-left: 30px;
     }
     .final{
-        height: 50vh;
+        height: 300px;
         width: 100%;
         background-color: #e68429;
         display: flex;
@@ -988,13 +986,13 @@ body{
         border-radius: 6px 6px 6px 6px;
     }
     section{
-        height: 440vh;
+        height: 3900px;
         width: 100%;
     }
     .main_div{
-        height: 80vh;
+        height: 600px;
         width: 100%;
-        background-image: url("Images/Living-room-design-for-about-us-page.jpg");
+        background-image: url("../Images/Living-room-design-for-about-us-page.jpg");
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
@@ -1015,15 +1013,16 @@ body{
         font-weight: 600;
     }
     .Our_story{
-        height: 80vh;
+        height: 800px;
         width: 100%;
         display: flex;
         justify-content: space-evenly;
         align-items: center;
     }
     .story_info{
-        height: 70vh;
+        height: auto;
         width: 50vw;
+        align-content: center;
     }
     .story_heading{
         font-weight: 700;
@@ -1032,11 +1031,11 @@ body{
     .story{
         width: 43vw;
         margin-top: 15px;
-        font-size: 18px;
+        font-size: 17px;
         color: #4b5563;
     }
     .story_img{
-        height: 60vh;
+        height: 500px;
         width: 40vw;
         background-color: #e7e7e7;
         text-align: center;
@@ -1044,19 +1043,19 @@ body{
         border-radius: 6px 6px 6px 6px;
     }
     .story_img>img{
-        height: 50vh;
+        height: 400px;
         width: 35vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .our_values{
-        height: 100vh;
+        height: 1000px;
         width: 100%;
         background-color: rgb(249 250 251);
         align-content: center;
     }
     .our_values_heading{
-        height: 25vh;
+        height: 180px;
         width: 100%;
         display: grid;
         place-content: center;
@@ -1075,14 +1074,14 @@ body{
         text-align: center;
     }
     .values_container{
-        height: 60vh;
+        height: 600px;
         width: 100%;
         display: flex;
         align-items: center;
         justify-content: space-evenly;
     }
     .values_container>div{
-        height: 40vh;
+        height: 400px;
         width: 20vw;
         display: grid;
         place-content: center;
@@ -1109,12 +1108,12 @@ body{
         color: #4b5563;
     }
     .meet_our_team{
-        height: 130vh;
+        height: 1200px;
         width: 100%;
         align-content: center;
     }
     .meet_team_heading{
-        height: 20vh;
+        height: 130px;
         width: 100%;
         display: grid;
         place-content: center;
@@ -1132,20 +1131,20 @@ body{
         font-weight: 500;
     }
     .myteam_div{
-        height: 94vh;
+        height: 900px;
         width: 100%;
         display: flex;
         justify-content: space-evenly;
         align-items: center;
     }
     .myteam_div>div{
-        height: 80vh;
+        height: 700px;
         width: 30vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .team_member_img{
-        height: 50vh;
+        height: 400px;
         width: 100%;
     }
     .team_member_img>img{
@@ -1175,7 +1174,7 @@ body{
         margin-left: 30px;
     }
     .final{
-        height: 50vh;
+        height: 300px;
         width: 100%;
         background-color: #e68429;
         display: flex;
@@ -1433,13 +1432,13 @@ body{
         border-radius: 6px 6px 6px 6px;
     }
     section{
-        height: 440vh;
+        height: 3900px;
         width: 100%;
     }
     .main_div{
-        height: 80vh;
+        height: 600px;
         width: 100%;
-        background-image: url("Images/Living-room-design-for-about-us-page.jpg");
+        background-image: url("../Images/Living-room-design-for-about-us-page.jpg");
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
@@ -1460,15 +1459,16 @@ body{
         font-weight: 600;
     }
     .Our_story{
-        height: 80vh;
+        height: 800px;
         width: 100%;
         display: flex;
         justify-content: space-evenly;
         align-items: center;
     }
     .story_info{
-        height: 70vh;
+        height: auto;
         width: 50vw;
+        align-content: center;
     }
     .story_heading{
         font-weight: 700;
@@ -1477,11 +1477,11 @@ body{
     .story{
         width: 43vw;
         margin-top: 15px;
-        font-size: 18px;
+        font-size: 17px;
         color: #4b5563;
     }
     .story_img{
-        height: 60vh;
+        height: 500px;
         width: 40vw;
         background-color: #e7e7e7;
         text-align: center;
@@ -1489,19 +1489,19 @@ body{
         border-radius: 6px 6px 6px 6px;
     }
     .story_img>img{
-        height: 50vh;
+        height: 400px;
         width: 35vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .our_values{
-        height: 100vh;
+        height: 1000px;
         width: 100%;
         background-color: rgb(249 250 251);
         align-content: center;
     }
     .our_values_heading{
-        height: 25vh;
+        height: 180px;
         width: 100%;
         display: grid;
         place-content: center;
@@ -1520,14 +1520,14 @@ body{
         text-align: center;
     }
     .values_container{
-        height: 60vh;
+        height: 600px;
         width: 100%;
         display: flex;
         align-items: center;
         justify-content: space-evenly;
     }
     .values_container>div{
-        height: 40vh;
+        height: 400px;
         width: 20vw;
         display: grid;
         place-content: center;
@@ -1554,12 +1554,12 @@ body{
         color: #4b5563;
     }
     .meet_our_team{
-        height: 130vh;
+        height: 1200px;
         width: 100%;
         align-content: center;
     }
     .meet_team_heading{
-        height: 20vh;
+        height: 130px;
         width: 100%;
         display: grid;
         place-content: center;
@@ -1577,20 +1577,20 @@ body{
         font-weight: 500;
     }
     .myteam_div{
-        height: 94vh;
+        height: 900px;
         width: 100%;
         display: flex;
         justify-content: space-evenly;
         align-items: center;
     }
     .myteam_div>div{
-        height: 80vh;
+        height: 700px;
         width: 30vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .team_member_img{
-        height: 50vh;
+        height: 400px;
         width: 100%;
     }
     .team_member_img>img{
@@ -1620,7 +1620,7 @@ body{
         margin-left: 30px;
     }
     .final{
-        height: 50vh;
+        height: 300px;
         width: 100%;
         background-color: #e68429;
         display: flex;
