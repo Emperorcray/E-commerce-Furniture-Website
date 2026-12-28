@@ -4,11 +4,9 @@ An e-commerce website built to help users find the best furniture for the interi
 
 **Client:** HTML, CSS, JavaScript
 
-**Server:** PHP
 
-**Database:** MySQL
 
-**Preview Link:** https://luxelinteriors.thsite.top
+**Preview Link:** https://luxelinteriors.vercel.app/
 ## Features
 
 - Multi-page navigation with About us, services, products, contact pages
