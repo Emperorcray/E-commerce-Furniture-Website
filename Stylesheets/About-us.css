@@ -287,13 +287,13 @@ body{
         align-items: center;
     }
     .myteam_div>div{
-        height: 500px;
+        height: 420px;
         width: 30vw;
         border-radius: 8px 8px 8px 8px;
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
     .team_member_img{
-        height: 200px;
+        height: 180px;
         width: 100%;
     }
     .team_member_img>img{
@@ -304,7 +304,7 @@ body{
     }
     .member_name{
         width: 20vw;
-        font-size: 16px;
+        font-size: 15px;
         font-weight: 600;
         margin-top: 10px;
         margin-left: 30px;
@@ -315,14 +315,14 @@ body{
         color: #e68429;
         margin-top: 10px;
         margin-left: 30px;
-        font-size: 14px;
+        font-size: 13px;
     }
     .member_info{
         width: 20vw;
         color: #4b5563;
         margin-top: 10px;
         margin-left: 30px;
-        font-size: 14px;
+        font-size: 13px;
     }
     .final{
         height: 300px;
